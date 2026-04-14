@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Couleurs principales -->
+    <color name="md_theme_primary">#4CAF50</color>        <!-- vert principal -->
+    <color name="md_theme_onPrimary">#FFFFFF</color>
+
+    <color name="md_theme_secondary">#03A9F4</color>      <!-- bleu secondaire -->
+    <color name="md_theme_onSecondary">#FFFFFF</color>
+
+    <color name="md_theme_background">#F5F5F5</color>     <!-- gris très clair -->
+    <color name="md_theme_onBackground">#212121</color>
+
+    <color name="md_theme_surface">#FFFFFF</color>        <!-- blanc pour cartes -->
+    <color name="md_theme_onSurface">#212121</color>
+
+    <color name="md_theme_error">#B00020</color>
+    <color name="md_theme_restaurants_accent">#2196F3</color>  <!-- bleu -->
+    <!-- Anciennes couleurs éventuellement utilisées par défaut -->
+    <color name="black">#000000</color>
+    <color name="white">#FFFFFF</color>
+</resources>
