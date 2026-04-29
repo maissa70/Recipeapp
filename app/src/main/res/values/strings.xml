@@ -1,3 +1,30 @@
 <resources>
     <string name="app_name">RecipeApp</string>
+    <string name="splash_subtitle">Des recettes saines à portée de main</string>
+    <string name="login">Connexion</string>
+    <string name="register">Inscription</string>
+    <string name="email">Email</string>
+    <string name="password">Mot de passe</string>
+    <string name="confirm_password">Confirmer le mot de passe</string>
+    <string name="no_account">Pas de compte ? Inscris-toi</string>
+    <string name="already_account">Déjà un compte ? Connecte-toi</string>
+    <string name="add_to_favorites">Ajouter aux favoris</string>
+    <string name="already_favorite">Déjà en favoris</string>
+    <string name="no_recipes">Aucune recette trouvée</string>
+    <string name="no_favorites">Aucun favori pour le moment</string>
+    <string name="no_restaurants">Aucun restaurant disponible</string>
+    <string name="retry">Réessayer</string>
+    <string name="ingredients">Ingrédients</string>
+    <string name="calories_format">≈ %1$d kcal</string>
+    <string name="confirm_delete">Supprimer ce favori ?</string>
+    <string name="delete">Supprimer</string>
+    <string name="cancel">Annuler</string>
+    <string name="call">Appeler</string>
+    <string name="error_network">Erreur de connexion réseau</string>
+    <string name="error_generic">Une erreur est survenue</string>
+    <string name="nutrition">Nutrition</string>
+    <string name="logout">Déconnexion</string>
+    <string name="calories_percent">%1$d%%</string>
+    <string name="recipe_count">%1$d recette%2$s</string>
+    <string name="favorites_saved_count">%1$d recette%2$s sauvegardée%3$s</string>
 </resources>

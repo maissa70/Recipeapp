@@ -22,6 +22,9 @@ public interface FavoriteRecipeDao {
     @Delete
     void deleteFavorite(FavoriteRecipe favoriteRecipe);
 
+    @Query("DELETE FROM favorite_recipes WHERE id = :id")
+    void deleteFavoriteById(int id);
+
     // LIRE tous les favoris
     @Query("SELECT * FROM favorite_recipes")
     LiveData<List<FavoriteRecipe>> getAllFavorites();

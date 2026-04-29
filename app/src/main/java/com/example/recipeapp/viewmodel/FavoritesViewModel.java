@@ -37,4 +37,8 @@ public class FavoritesViewModel extends AndroidViewModel {
     public void removeFavorite(FavoriteRecipe favoriteRecipe) {
         favoritesRepository.deleteFavorite(favoriteRecipe);
     }
+
+    public void removeFavoriteById(int id) {
+        favoritesRepository.removeFavoriteById(id);
+    }
 }

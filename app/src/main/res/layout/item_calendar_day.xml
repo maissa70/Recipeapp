@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="56dp"
+    android:layout_height="72dp"
+    android:orientation="vertical"
+    android:gravity="center"
+    android:layout_marginHorizontal="4dp"
+    android:background="@drawable/selector_calendar_day"
+    android:padding="4dp">
+
+    <!-- Nom du jour -->
+    <TextView
+        android:id="@+id/tvCalDayName"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Lun"
+        android:textSize="11sp"
+        android:textColor="@color/md_theme_outline"/>
+
+    <!-- Numéro -->
+    <TextView
+        android:id="@+id/tvCalDayNumber"
+        android:layout_width="38dp"
+        android:layout_height="38dp"
+        android:gravity="center"
+        android:text="12"
+        android:textSize="16sp"
+        android:textStyle="bold"
+        android:textColor="@color/md_theme_onBackground"
+        android:background="@drawable/bg_calendar_day_normal"
+        android:layout_marginTop="2dp"/>
+
+    <!-- Point repas -->
+    <View
+        android:id="@+id/dotCalMeal"
+        android:layout_width="5dp"
+        android:layout_height="5dp"
+        android:layout_marginTop="3dp"
+        android:background="@drawable/bg_cal_dot"
+        android:visibility="invisible"/>
+</LinearLayout>

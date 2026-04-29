@@ -1,37 +1,68 @@
 <?xml version="1.0" encoding="utf-8"?>
-<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+<androidx.coordinatorlayout.widget.CoordinatorLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
     xmlns:app="http://schemas.android.com/apk/res-auto"
-    android:orientation="vertical"
-    android:background="@color/md_theme_background"
     android:layout_width="match_parent"
     android:layout_height="match_parent">
 
-    <!-- Barre d'app en haut -->
-    <com.google.android.material.appbar.MaterialToolbar
-        android:id="@+id/topAppBarMain"
-        style="@style/Widget.Material3.Toolbar"
+    <!-- AppBar : Toolbar + barre de recherche -->
+    <com.google.android.material.appbar.AppBarLayout
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
-        android:background="@color/md_theme_primary"
-        app:title="Recettes"
-        app:titleTextColor="@color/md_theme_onPrimary" />
+        android:background="@color/md_theme_primary">
 
-    <!-- Contenu principal (changera selon l'onglet sélectionné) -->
+        <!-- Toolbar principale -->
+        <com.google.android.material.appbar.MaterialToolbar
+            android:id="@+id/topAppBarMain"
+            android:layout_width="match_parent"
+            android:layout_height="?attr/actionBarSize"
+            android:background="@color/md_theme_primary"
+            app:title="@string/app_name"
+            app:titleTextColor="@color/md_theme_onPrimary"
+            app:menu="@menu/menu_main" />
+
+        <!-- Barre de recherche simple -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:paddingStart="@dimen/spacing_12"
+            android:paddingEnd="@dimen/spacing_12"
+            android:paddingBottom="@dimen/spacing_12">
+
+            <EditText
+                android:id="@+id/etSearch"
+                android:layout_width="match_parent"
+                android:layout_height="40dp"
+                android:background="@android:color/white"
+                android:paddingStart="12dp"
+                android:paddingEnd="12dp"
+                android:hint="Rechercher une recette..."
+                android:textColor="@color/md_theme_onSurface"
+                android:textColorHint="@color/md_theme_outline"
+                android:imeOptions="actionSearch"
+                android:inputType="text"
+                android:singleLine="true" />
+        </LinearLayout>
+
+    </com.google.android.material.appbar.AppBarLayout>
+
+    <!-- Contenu dynamique (Recettes / Favoris / Restaurants) -->
     <FrameLayout
         android:id="@+id/mainContentContainer"
         android:layout_width="match_parent"
-        android:layout_height="0dp"
-        android:layout_weight="1" />
+        android:layout_height="match_parent"
+        android:layout_marginBottom="80dp"
+        app:layout_behavior="@string/appbar_scrolling_view_behavior" />
 
-    <!-- Barre de navigation en bas -->
+    <!-- Bottom navigation -->
     <com.google.android.material.bottomnavigation.BottomNavigationView
         android:id="@+id/bottomNavigation"
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
+        android:layout_gravity="bottom"
         android:background="@color/md_theme_surface"
         app:menu="@menu/menu_bottom_nav"
-        app:itemIconTint="@color/md_theme_primary"
-        app:itemTextColor="@color/md_theme_primary"
         app:labelVisibilityMode="labeled" />
 
-</LinearLayout>
+</androidx.coordinatorlayout.widget.CoordinatorLayout>

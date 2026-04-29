@@ -1,0 +1,46 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="120dp"
+    android:height="120dp"
+    android:viewportWidth="100"
+    android:viewportHeight="100">
+
+    <!-- Fond circulaire vert (garde ta couleur) -->
+    <path
+        android:fillColor="#00695C"
+        android:pathData="M50,50m-45,0a45,45 0,1 1,90 0a45,45 0,1 1,-90 0" />
+
+    <!-- Corps de la casserole -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M30,50L70,50L70,65C70,70 65,72 60,72L40,72C35,72 30,70 30,65Z" />
+
+    <!-- Couvercle -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M35,45C35,42 40,40 50,40C60,40 65,42 65,45Z" />
+
+    <!-- Poignée du couvercle -->
+    <path
+        android:fillColor="#B2DFDB"
+        android:pathData="M47,37L53,37L53,40L47,40Z" />
+
+    <!-- Poignée gauche -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M26,52L30,52L30,62L26,62Z" />
+
+    <!-- Poignée droite -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M70,52L74,52L74,62L70,62Z" />
+
+    <!-- Vapeur (élément cuisine très reconnaissable) -->
+    <path
+        android:fillColor="#B2DFDB"
+        android:pathData="M42,30C42,27 44,25 44,23C44,21 42,20 42,18C46,20 48,23 48,26C48,28 46,30 46,32C46,34 48,36 48,38C44,36 42,33 42,30Z" />
+
+    <path
+        android:fillColor="#B2DFDB"
+        android:pathData="M54,30C54,27 56,25 56,23C56,21 54,20 54,18C58,20 60,23 60,26C60,28 58,30 58,32C58,34 60,36 60,38C56,36 54,33 54,30Z" />
+
+</vector>

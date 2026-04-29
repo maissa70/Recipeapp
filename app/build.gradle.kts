@@ -73,4 +73,7 @@ dependencies {
 
     // Firebase Auth
     implementation("com.google.firebase:firebase-auth")
+
+    // SwipeRefreshLayout (pour le pull-to-refresh)
+    implementation("androidx.swiperefreshlayout:swiperefreshlayout:1.1.0")
 }

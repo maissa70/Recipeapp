@@ -3,13 +3,14 @@
     xmlns:app="http://schemas.android.com/apk/res-auto">
 
     <item
-        android:id="@+id/action_favorites"
-        android:title="Favoris"
-        app:showAsAction="never" />
+        android:id="@+id/action_my_recipes"
+        android:title="Mes recettes"
+        android:icon="@android:drawable/ic_menu_edit"
+        app:showAsAction="ifRoom" />
 
     <item
-        android:id="@+id/action_restaurants"
-        android:title="Restaurants"
+        android:id="@+id/action_settings"
+        android:title="Paramètres"
         app:showAsAction="never" />
 
     <item

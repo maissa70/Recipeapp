@@ -42,4 +42,8 @@ public class FavoritesRepository {
     public void deleteFavorite(FavoriteRecipe favoriteRecipe) {
         executorService.execute(() -> favoriteRecipeDao.deleteFavorite(favoriteRecipe));
     }
+
+    public void removeFavoriteById(int id) {
+        executorService.execute(() -> favoriteRecipeDao.deleteFavoriteById(id));
+    }
 }

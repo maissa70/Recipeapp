@@ -1,0 +1,82 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.google.android.material.card.MaterialCardView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_margin="@dimen/spacing_12"
+    android:foreground="?attr/selectableItemBackground"
+    app:cardCornerRadius="@dimen/card_radius"
+    app:cardElevation="4dp"
+    app:strokeWidth="0dp">
+
+    <LinearLayout
+        android:orientation="horizontal"
+        android:padding="@dimen/spacing_12"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content">
+
+        <!-- Image (si dispo) -->
+        <ImageView
+            android:id="@+id/ivUserRecipeImage"
+            android:layout_width="80dp"
+            android:layout_height="80dp"
+            android:scaleType="centerCrop"
+            android:background="#DDDDDD"
+            android:contentDescription="@string/app_name"
+            android:layout_marginEnd="@dimen/spacing_12" />
+
+        <!-- Texte (titre + description + note) -->
+        <LinearLayout
+            android:orientation="vertical"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1">
+
+            <TextView
+                android:id="@+id/tvUserRecipeTitle"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Titre de la recette"
+                android:textStyle="bold"
+                android:textSize="18sp"
+                android:textColor="@color/md_theme_onSurface"
+                android:maxLines="1"
+                android:ellipsize="end" />
+
+            <TextView
+                android:id="@+id/tvUserRecipeDescription"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Description courte de la recette"
+                android:textSize="13sp"
+                android:textColor="@color/md_theme_outline"
+                android:maxLines="2"
+                android:ellipsize="end"
+                android:layout_marginTop="4dp" />
+
+            <TextView
+                android:id="@+id/tvUserRecipeNote"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Remarque personnelle"
+                android:textSize="12sp"
+                android:textColor="@color/md_theme_secondary"
+                android:maxLines="1"
+                android:ellipsize="end"
+                android:layout_marginTop="4dp" />
+        </LinearLayout>
+
+        <!-- Bouton partage -->
+        <ImageView
+            android:id="@+id/ivShareUserRecipe"
+            android:layout_width="32dp"
+            android:layout_height="32dp"
+            android:src="@android:drawable/ic_menu_share"
+            android:tint="@color/md_theme_primary"
+            android:contentDescription="Partager"
+            android:layout_marginStart="@dimen/spacing_8" />
+
+    </LinearLayout>
+
+</com.google.android.material.card.MaterialCardView>

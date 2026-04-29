@@ -7,30 +7,34 @@ import androidx.room.Room;
 import androidx.room.RoomDatabase;
 
 import com.example.recipeapp.model.FavoriteRecipe;
+import com.example.recipeapp.model.UserRecipe;
+import com.example.recipeapp.model.SavedRestaurant;
+import com.example.recipeapp.model.MealPlan;
 
 @Database(
-        entities = {FavoriteRecipe.class},
-        version = 1,
+        entities = {FavoriteRecipe.class, UserRecipe.class, SavedRestaurant.class, MealPlan.class},
+        version = 5,
         exportSchema = false
 )
 public abstract class AppDatabase extends RoomDatabase {
 
     private static volatile AppDatabase INSTANCE;
 
-    // DAO accessible depuis la DB
     public abstract FavoriteRecipeDao favoriteRecipeDao();
+    public abstract UserRecipeDao userRecipeDao();
+    public abstract SavedRestaurantDao savedRestaurantDao();
+    public abstract MealPlanDao mealPlanDao();  // ✅ AJOUTER CETTE LIGNE
 
-    // Singleton pour avoir une seule instance de DB dans l'application
     public static AppDatabase getInstance(Context context) {
         if (INSTANCE == null) {
-            synchronized (AppDatabase.class) { // sécurité multi-thread
+            synchronized (AppDatabase.class) {
                 if (INSTANCE == null) {
                     INSTANCE = Room.databaseBuilder(
                                     context.getApplicationContext(),
                                     AppDatabase.class,
-                                    "recipe_app_db"          // nom du fichier de base de données
+                                    "recipe_app_db"
                             )
-                            .fallbackToDestructiveMigration() // simple pour un projet académique
+                            .fallbackToDestructiveMigration()
                             .build();
                 }
             }

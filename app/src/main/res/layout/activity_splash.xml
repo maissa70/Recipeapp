@@ -1,59 +1,81 @@
 <?xml version="1.0" encoding="utf-8"?>
-<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+<androidx.constraintlayout.widget.ConstraintLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
     xmlns:app="http://schemas.android.com/apk/res-auto"
     android:layout_width="match_parent"
     android:layout_height="match_parent"
-    android:gravity="center">
+    android:background="@drawable/bg_gradient_splash">
 
-    <LinearLayout
+    <androidx.constraintlayout.widget.ConstraintLayout
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"
-        android:orientation="vertical"
-        android:gravity="center"
-        android:layout_centerInParent="true">
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent">
 
-        <!-- Logo dans un cercle blanc -->
+        <!-- Logo avec ombre élégante -->
         <com.google.android.material.card.MaterialCardView
+            android:id="@+id/cardLogo"
             android:layout_width="140dp"
             android:layout_height="140dp"
             app:cardCornerRadius="70dp"
-            app:cardElevation="8dp"
-            app:cardBackgroundColor="@android:color/white">
+            app:cardElevation="12dp"
+            app:cardBackgroundColor="@color/md_theme_onPrimary"
+            app:layout_constraintTop_toTopOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintEnd_toEndOf="parent">
 
             <ImageView
                 android:id="@+id/ivSplashLogo"
                 android:layout_width="100dp"
                 android:layout_height="100dp"
-                android:layout_gravity="center"
-                android:src="@mipmap/ic_launcher"
-                android:contentDescription="@string/app_name" />
+                android:src="@drawable/ic_recipe_logo"
+                android:contentDescription="@string/app_name"
+                android:layout_gravity="center"/>
         </com.google.android.material.card.MaterialCardView>
 
-        <!-- Nom de l'app -->
+        <!-- Nom de l'application -->
         <TextView
-            android:id="@+id/tvSplashTitle"
+            android:id="@+id/tvAppName"
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"
-            android:text="RecipeApp"
-            android:textSize="38sp"
+            android:text="@string/app_name"
+            android:textSize="42sp"
             android:textStyle="bold"
-            android:textColor="@android:color/white"
+            android:textColor="@color/md_theme_onPrimary"
+            android:letterSpacing="0.02"
             android:fontFamily="sans-serif-medium"
             android:layout_marginTop="32dp"
-            android:letterSpacing="0.1" />
+            app:layout_constraintTop_toBottomOf="@id/cardLogo"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintEnd_toEndOf="parent"/>
 
-        <!-- Sous-titre -->
+        <!-- Sous-titre élégant -->
         <TextView
             android:id="@+id/tvSplashSubtitle"
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"
-            android:text="Healthy recipes at your fingertips"
-            android:textSize="15sp"
-            android:textColor="#E0FFFFFF"
+            android:text="@string/splash_subtitle"
+            android:textSize="16sp"
+            android:textColor="#B2DFDB"
             android:fontFamily="sans-serif-light"
+            android:letterSpacing="0.04"
             android:layout_marginTop="8dp"
-            android:letterSpacing="0.05" />
+            app:layout_constraintTop_toBottomOf="@id/tvAppName"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintEnd_toEndOf="parent"/>
 
-    </LinearLayout>
+    </androidx.constraintlayout.widget.ConstraintLayout>
 
-</RelativeLayout>
+    <!-- Indicateur de chargement en bas -->
+    <ProgressBar
+        android:layout_width="32dp"
+        android:layout_height="32dp"
+        android:indeterminateTint="@color/md_theme_onPrimary"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        android:layout_marginBottom="48dp"/>
+
+</androidx.constraintlayout.widget.ConstraintLayout>

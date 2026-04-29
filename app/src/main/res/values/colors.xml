@@ -1,21 +1,30 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <!-- Couleurs principales -->
-    <color name="md_theme_primary">#4CAF50</color>        <!-- vert principal -->
+    <!-- Thème Principal -->
+    <color name="md_theme_primary">#00695C</color>
     <color name="md_theme_onPrimary">#FFFFFF</color>
+    <color name="md_theme_primaryContainer">#B2DFDB</color>
+    <color name="md_theme_onPrimaryContainer">#00201C</color>
 
-    <color name="md_theme_secondary">#03A9F4</color>      <!-- bleu secondaire -->
-    <color name="md_theme_onSecondary">#FFFFFF</color>
+    <color name="md_theme_secondary">#FFB300</color>
+    <color name="md_theme_onSecondary">#1A0A00</color>
 
-    <color name="md_theme_background">#F5F5F5</color>     <!-- gris très clair -->
-    <color name="md_theme_onBackground">#212121</color>
+    <!-- Couleurs de surface et texte -->
+    <color name="md_theme_background">#F8F9FA</color>
+    <color name="md_theme_onBackground">#1C1B1F</color>
+    <color name="md_theme_surface">#FFFFFF</color>
+    <color name="md_theme_onSurface">#1C1B1F</color>
+    <color name="md_theme_surfaceVariant">#E7E7E7</color>
+    <color name="md_theme_onSurfaceVariant">#49454F</color>
+    <color name="md_theme_outline">#BDBDBD</color>
 
-    <color name="md_theme_surface">#FFFFFF</color>        <!-- blanc pour cartes -->
-    <color name="md_theme_onSurface">#212121</color>
+    <!-- Erreur -->
+    <color name="md_theme_error">#BA1A1A</color>
 
-    <color name="md_theme_error">#B00020</color>
-    <color name="md_theme_restaurants_accent">#2196F3</color>  <!-- bleu -->
-    <!-- Anciennes couleurs éventuellement utilisées par défaut -->
-    <color name="black">#000000</color>
-    <color name="white">#FFFFFF</color>
+    <!-- Couleur spécifique Restaurants -->
+    <color name="md_theme_restaurants_accent">#2E7D32</color>
+    <color name="orange_accent">#FF9800</color>
+
+    <!-- Utilitaire -->
+    <color name="scrim">#80000000</color>
 </resources>

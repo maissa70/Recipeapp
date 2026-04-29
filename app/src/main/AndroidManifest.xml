@@ -30,7 +30,23 @@
             android:name=".LoginActivity"
             android:exported="false" />
 
+
+        <activity
+            android:name=".ShoppingListActivity"
+            android:exported="false"
+            android:label="Liste de courses"
+            android:theme="@style/Theme.RecipeApp"/>
+
+        <activity
+            android:name=".MealPlannerActivity"
+            android:exported="false"
+            android:label="Planificateur de repas"
+            android:theme="@style/Theme.RecipeApp"/>
+
         <!-- App screens -->
+        <activity android:name=".AddEditRestaurantActivity" />
+        <activity android:name=".AddEditUserRecipeActivity" />
+        <activity android:name=".MyRecipesActivity" />
         <activity android:name=".RecipeDetailsActivity" />
         <activity android:name=".FavoritesActivity" />
         <activity android:name=".RestaurantsActivity" />

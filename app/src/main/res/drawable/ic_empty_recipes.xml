@@ -1,0 +1,39 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="120dp"
+    android:height="120dp"
+    android:viewportWidth="24"
+    android:viewportHeight="24">
+
+    <!-- Assiette extérieure -->
+    <path
+        android:fillColor="#E0E0E0"
+        android:pathData="M12,2
+                          A10,10 0 1,1 11.9,2 Z"/>
+
+    <!-- Cercle intérieur (vide) -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M12,6
+                          A6,6 0 1,1 11.9,6 Z"/>
+
+    <!-- Fourchette minimaliste -->
+    <path
+        android:fillColor="#9E9E9E"
+        android:pathData="M17,5
+                          V11
+                          C17,12.1 16.1,13 15,13
+                          V19
+                          H14
+                          V13
+                          C12.9,13 12,12.1 12,11
+                          V5
+                          H13
+                          V10
+                          H14
+                          V5
+                          H15
+                          V10
+                          H16
+                          V5 Z"/>
+
+</vector>
